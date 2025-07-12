@@ -1,0 +1,506 @@
+INFO 2025-06-30 10:46:08,440 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 10:46:19,874 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 10:46:20,379 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 10:46:26,880 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 10:46:27,817 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 10:46:30,840 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 10:46:39,044 basehttp "POST /login/ HTTP/1.1" 200 5091
+INFO 2025-06-30 10:47:32,735 basehttp "GET /delete/13/ HTTP/1.1" 302 0
+INFO 2025-06-30 10:47:32,775 basehttp "GET /dashboard/ HTTP/1.1" 200 4659
+INFO 2025-06-30 10:47:49,422 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 10:47:49,887 basehttp "GET /faculty/ HTTP/1.1" 200 2959
+INFO 2025-06-30 10:47:50,450 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 10:47:56,412 basehttp "GET /profile/ HTTP/1.1" 200 7383
+INFO 2025-06-30 10:49:12,122 basehttp "GET /profile/ HTTP/1.1" 200 7383
+INFO 2025-06-30 10:49:25,935 basehttp "GET /profile/ HTTP/1.1" 200 7370
+INFO 2025-06-30 10:49:36,669 basehttp "GET /profile/ HTTP/1.1" 200 7367
+INFO 2025-06-30 10:49:37,402 basehttp "GET /profile/ HTTP/1.1" 200 7367
+INFO 2025-06-30 10:49:37,532 basehttp "GET /profile/ HTTP/1.1" 200 7367
+INFO 2025-06-30 10:49:46,263 basehttp "GET /profile/ HTTP/1.1" 200 7372
+INFO 2025-06-30 10:49:47,373 basehttp "GET /profile/ HTTP/1.1" 200 7372
+INFO 2025-06-30 10:49:47,549 basehttp "GET /profile/ HTTP/1.1" 200 7372
+INFO 2025-06-30 10:49:48,026 basehttp "GET /profile/ HTTP/1.1" 200 7372
+INFO 2025-06-30 10:49:48,219 basehttp "GET /profile/ HTTP/1.1" 200 7372
+INFO 2025-06-30 10:49:54,310 basehttp "GET /profile/ HTTP/1.1" 200 7371
+INFO 2025-06-30 10:50:08,425 basehttp "GET /profile/ HTTP/1.1" 200 7367
+INFO 2025-06-30 10:50:17,088 basehttp "GET /profile/ HTTP/1.1" 200 7370
+INFO 2025-06-30 10:50:18,033 basehttp "GET /profile/ HTTP/1.1" 200 7370
+INFO 2025-06-30 10:50:18,409 basehttp "GET /profile/ HTTP/1.1" 200 7370
+INFO 2025-06-30 10:50:26,231 basehttp "GET /profile/ HTTP/1.1" 200 7370
+INFO 2025-06-30 10:50:26,687 basehttp "GET /profile/ HTTP/1.1" 200 7370
+INFO 2025-06-30 10:50:26,883 basehttp "GET /profile/ HTTP/1.1" 200 7370
+INFO 2025-06-30 10:50:39,979 basehttp "GET /profile/ HTTP/1.1" 200 7383
+INFO 2025-06-30 10:52:11,227 basehttp "GET /profile/ HTTP/1.1" 200 7365
+INFO 2025-06-30 10:53:53,885 basehttp "GET /profile/ HTTP/1.1" 200 7365
+INFO 2025-06-30 10:54:03,350 basehttp "GET /profile/ HTTP/1.1" 200 7353
+INFO 2025-06-30 10:54:21,922 basehttp "GET /profile/ HTTP/1.1" 200 7353
+INFO 2025-06-30 10:54:31,952 basehttp "GET /profile/ HTTP/1.1" 200 7353
+INFO 2025-06-30 10:55:01,922 basehttp "GET /profile/ HTTP/1.1" 200 7353
+INFO 2025-06-30 10:55:42,965 basehttp "GET /profile/ HTTP/1.1" 200 7340
+INFO 2025-06-30 10:58:25,345 basehttp "GET /profile/ HTTP/1.1" 200 7928
+INFO 2025-06-30 10:58:36,580 basehttp "GET /profile/ HTTP/1.1" 200 7928
+INFO 2025-06-30 10:59:08,336 basehttp "GET /profile/ HTTP/1.1" 200 7343
+INFO 2025-06-30 10:59:46,518 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 10:59:47,075 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 10:59:52,379 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 10:59:52,862 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 10:59:54,096 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 10:59:54,654 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:00:00,979 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:00:01,492 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:00:05,787 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:00:06,280 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:00:08,514 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:00:08,980 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:00:10,198 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:00:10,671 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:00:12,917 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:00:13,445 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:00:21,805 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:00:22,296 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:01:27,695 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:01:28,178 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:01:32,464 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:01:33,023 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:01:54,624 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\mypro\settings.py changed, reloading.
+INFO 2025-06-30 11:01:55,098 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:04:08,934 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\mypro\settings.py changed, reloading.
+INFO 2025-06-30 11:04:09,523 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:04:31,128 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:04:31,576 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:04:33,801 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:04:34,269 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:04:36,518 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:04:36,983 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:04:39,238 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\models.py changed, reloading.
+INFO 2025-06-30 11:04:39,729 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:07:04,716 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:07:05,785 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:07:08,079 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:07:08,628 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:07:11,858 basehttp "GET / HTTP/1.1" 200 1706
+WARNING 2025-06-30 11:07:14,632 log Not Found: /profile/
+WARNING 2025-06-30 11:07:14,632 basehttp "GET /profile/ HTTP/1.1" 404 3718
+INFO 2025-06-30 11:08:04,048 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:08:04,529 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:08:12,929 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:08:13,527 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:08:22,143 basehttp "GET /profile/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:08:22,151 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 11:08:24,923 basehttp - Broken pipe from ('127.0.0.1', 60355)
+INFO 2025-06-30 11:08:24,982 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 11:08:26,398 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 11:08:28,811 basehttp "GET /profile/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:08:28,814 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 11:08:37,544 basehttp - Broken pipe from ('127.0.0.1', 60356)
+INFO 2025-06-30 11:08:37,556 basehttp "POST /login/ HTTP/1.1" 200 4659
+INFO 2025-06-30 11:08:40,401 basehttp "GET /profile/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:08:40,404 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 11:09:53,983 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:09:54,508 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:10:00,743 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:10:01,290 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:11:12,617 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 11:11:24,984 basehttp "POST /login/ HTTP/1.1" 200 4659
+INFO 2025-06-30 11:11:26,357 basehttp "GET /profile/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:11:26,360 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 11:12:58,137 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:12:58,716 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:13:03,921 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:13:04,482 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:13:09,781 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 11:13:13,971 basehttp "POST /login/ HTTP/1.1" 200 4659
+ERROR 2025-06-30 11:13:15,424 log Internal Server Error: /profile/
+Traceback (most recent call last):
+  File "C:\Users\ksubh\.virtualenvs\jango-g9vT7u-r\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ksubh\.virtualenvs\jango-g9vT7u-r\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py", line 125, in profile_view
+    return render(request, 'profile.html', {'user': user})
+  File "C:\Users\ksubh\.virtualenvs\jango-g9vT7u-r\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\ksubh\.virtualenvs\jango-g9vT7u-r\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\ksubh\.virtualenvs\jango-g9vT7u-r\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: profile.html
+ERROR 2025-06-30 11:13:15,426 basehttp "GET /profile/ HTTP/1.1" 500 84094
+INFO 2025-06-30 11:13:40,715 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:13:41,193 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:13:42,457 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:13:42,937 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:13:45,666 basehttp "GET /profile/ HTTP/1.1" 200 7819
+INFO 2025-06-30 11:14:08,763 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:14:09,280 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:14:23,797 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:14:24,397 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:14:24,967 basehttp "GET /profile/ HTTP/1.1" 200 7343
+INFO 2025-06-30 11:16:07,640 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:16:08,134 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:16:16,394 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:16:16,877 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:16:18,159 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:16:18,685 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:16:23,275 basehttp "GET /profile/ HTTP/1.1" 200 7458
+INFO 2025-06-30 11:18:10,188 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:18:10,798 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:18:12,741 basehttp "GET /profile/ HTTP/1.1" 200 7343
+INFO 2025-06-30 11:18:23,451 basehttp "POST /profile/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:18:23,504 basehttp "GET /profile/ HTTP/1.1" 200 7494
+INFO 2025-06-30 11:18:23,584 basehttp "GET /media/profiles/1258531.jpg HTTP/1.1" 200 364499
+INFO 2025-06-30 11:18:29,857 basehttp "GET /profile/ HTTP/1.1" 200 7373
+INFO 2025-06-30 11:18:32,215 basehttp "POST /login/ HTTP/1.1" 200 4659
+INFO 2025-06-30 11:18:33,736 basehttp "GET /profile/ HTTP/1.1" 200 7373
+INFO 2025-06-30 11:18:33,767 basehttp "GET /media/profiles/1258531.jpg HTTP/1.1" 304 0
+INFO 2025-06-30 11:18:38,143 basehttp "GET /logout/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:18:38,147 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 11:18:46,112 basehttp "POST /login/ HTTP/1.1" 200 4659
+INFO 2025-06-30 11:18:47,532 basehttp "GET /profile/ HTTP/1.1" 200 7373
+INFO 2025-06-30 11:18:47,559 basehttp "GET /media/profiles/1258531.jpg HTTP/1.1" 304 0
+INFO 2025-06-30 11:19:46,375 basehttp "POST /profile/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:19:46,418 basehttp "GET /profile/ HTTP/1.1" 200 7493
+INFO 2025-06-30 11:19:46,490 basehttp "GET /media/profiles/peakpx.jpg HTTP/1.1" 200 12341961
+INFO 2025-06-30 11:21:20,680 basehttp "POST /profile/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:21:20,724 basehttp "GET /profile/ HTTP/1.1" 200 7502
+INFO 2025-06-30 11:21:20,761 basehttp "GET /media/profiles/1258531_yqquxiI.jpg HTTP/1.1" 200 364499
+INFO 2025-06-30 11:22:09,094 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 11:22:09,654 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:22:20,883 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 11:23:02,991 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 11:23:05,570 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 11:23:42,872 basehttp "POST /register/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:23:42,877 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 11:23:49,974 basehttp - Broken pipe from ('127.0.0.1', 60490)
+INFO 2025-06-30 11:23:49,997 basehttp "POST /login/ HTTP/1.1" 200 3915
+INFO 2025-06-30 11:23:51,578 basehttp "GET /profile/ HTTP/1.1" 200 7351
+INFO 2025-06-30 11:23:54,261 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 11:23:55,313 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 11:23:56,717 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 11:48:26,667 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 11:48:28,802 basehttp "GET / HTTP/1.1" 200 1706
+WARNING 2025-06-30 11:48:28,896 log Not Found: /favicon.ico
+WARNING 2025-06-30 11:48:28,896 basehttp "GET /favicon.ico HTTP/1.1" 404 4412
+INFO 2025-06-30 11:48:31,498 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 11:48:34,834 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 11:48:43,687 basehttp "POST /login/ HTTP/1.1" 200 5826
+INFO 2025-06-30 11:49:30,119 basehttp "POST /login/ HTTP/1.1" 200 5826
+INFO 2025-06-30 11:49:52,972 basehttp "POST /login/ HTTP/1.1" 200 5826
+INFO 2025-06-30 11:50:05,100 basehttp "POST /login/ HTTP/1.1" 200 5826
+INFO 2025-06-30 11:51:52,746 basehttp "POST /login/ HTTP/1.1" 200 5793
+INFO 2025-06-30 11:52:24,616 basehttp "POST /login/ HTTP/1.1" 200 5839
+WARNING 2025-06-30 11:52:24,655 basehttp "GET /static/images/default.jpg HTTP/1.1" 404 1981
+INFO 2025-06-30 11:54:08,983 basehttp "POST /login/ HTTP/1.1" 200 5745
+WARNING 2025-06-30 11:54:08,997 basehttp "GET /static/images/default.jpg HTTP/1.1" 404 1981
+INFO 2025-06-30 11:55:39,134 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 11:55:42,737 basehttp "POST /login/ HTTP/1.1" 200 5763
+WARNING 2025-06-30 11:55:42,768 basehttp "GET /static/images/default.jpg HTTP/1.1" 404 1981
+INFO 2025-06-30 11:55:45,339 basehttp "GET /profile/ HTTP/1.1" 200 7395
+WARNING 2025-06-30 11:55:45,368 log Not Found: /media/profile_images/1258531_AvJYA7v.jpg
+WARNING 2025-06-30 11:55:45,369 basehttp "GET /media/profile_images/1258531_AvJYA7v.jpg HTTP/1.1" 404 4574
+INFO 2025-06-30 11:56:03,451 basehttp "POST /login/ HTTP/1.1" 200 5754
+WARNING 2025-06-30 11:56:03,479 basehttp "GET /static/images/default.jpg HTTP/1.1" 404 1981
+INFO 2025-06-30 11:56:04,698 basehttp "GET /profile/ HTTP/1.1" 200 7395
+WARNING 2025-06-30 11:56:04,729 log Not Found: /media/profile_images/1258531_AvJYA7v.jpg
+WARNING 2025-06-30 11:56:04,729 basehttp "GET /media/profile_images/1258531_AvJYA7v.jpg HTTP/1.1" 404 4574
+INFO 2025-06-30 11:56:11,340 basehttp "POST /profile/ HTTP/1.1" 302 0
+INFO 2025-06-30 11:56:11,490 basehttp "GET /profile/ HTTP/1.1" 200 7510
+INFO 2025-06-30 11:56:11,565 basehttp "GET /media/profiles/1258531_uqs56ve.jpg HTTP/1.1" 200 364499
+INFO 2025-06-30 11:56:18,787 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 11:56:20,587 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 11:56:20,608 basehttp "GET /media/profiles/1258531_uqs56ve.jpg HTTP/1.1" 304 0
+INFO 2025-06-30 11:56:24,800 basehttp "POST /login/ HTTP/1.1" 200 5754
+WARNING 2025-06-30 11:56:24,826 basehttp "GET /static/images/default.jpg HTTP/1.1" 404 1981
+INFO 2025-06-30 12:02:50,898 basehttp "POST /login/ HTTP/1.1" 200 5787
+WARNING 2025-06-30 12:02:50,912 basehttp "GET /static/images/default.jpg HTTP/1.1" 404 1981
+INFO 2025-06-30 12:03:07,371 basehttp "POST /login/ HTTP/1.1" 200 5767
+WARNING 2025-06-30 12:03:07,397 basehttp "GET /static/images/default.jpg HTTP/1.1" 404 1981
+INFO 2025-06-30 12:03:19,137 basehttp "POST /login/ HTTP/1.1" 200 5754
+WARNING 2025-06-30 12:03:19,161 basehttp "GET /static/images/default.jpg HTTP/1.1" 404 1981
+INFO 2025-06-30 12:03:21,277 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 12:03:21,301 basehttp "GET /media/profiles/1258531_uqs56ve.jpg HTTP/1.1" 304 0
+INFO 2025-06-30 12:03:37,118 basehttp "POST /login/ HTTP/1.1" 200 5651
+INFO 2025-06-30 12:05:03,234 basehttp "POST /login/ HTTP/1.1" 200 5651
+INFO 2025-06-30 12:06:53,909 basehttp "POST /login/ HTTP/1.1" 200 6741
+INFO 2025-06-30 12:07:34,490 basehttp "POST /login/ HTTP/1.1" 200 7767
+INFO 2025-06-30 12:16:32,209 basehttp "POST /login/ HTTP/1.1" 200 6827
+INFO 2025-06-30 12:17:14,541 basehttp "POST /login/ HTTP/1.1" 200 6827
+INFO 2025-06-30 12:51:27,486 basehttp "POST /login/ HTTP/1.1" 200 6818
+INFO 2025-06-30 12:51:40,646 basehttp "POST /login/ HTTP/1.1" 200 6821
+INFO 2025-06-30 12:51:51,140 basehttp "POST /login/ HTTP/1.1" 200 6828
+INFO 2025-06-30 12:53:40,315 basehttp "POST /login/ HTTP/1.1" 200 6822
+INFO 2025-06-30 12:54:52,227 basehttp "POST /login/ HTTP/1.1" 200 6828
+INFO 2025-06-30 12:56:27,335 basehttp "POST /login/ HTTP/1.1" 200 6820
+INFO 2025-06-30 12:56:29,442 basehttp "POST /login/ HTTP/1.1" 200 6820
+INFO 2025-06-30 12:56:47,920 basehttp "POST /login/ HTTP/1.1" 200 6794
+INFO 2025-06-30 12:56:50,091 basehttp "POST /login/ HTTP/1.1" 200 6794
+INFO 2025-06-30 12:58:40,441 basehttp "POST /login/ HTTP/1.1" 200 6880
+WARNING 2025-06-30 12:59:28,061 log Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-06-30 12:59:28,061 basehttp "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4523
+INFO 2025-06-30 13:00:20,928 basehttp "POST /login/ HTTP/1.1" 200 6879
+INFO 2025-06-30 13:00:29,352 basehttp "GET /dashboard/ HTTP/1.1" 200 6879
+INFO 2025-06-30 13:01:04,096 basehttp "GET /dashboard/ HTTP/1.1" 200 6844
+INFO 2025-06-30 13:01:10,209 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 13:01:10,240 basehttp "GET /media/profiles/1258531_uqs56ve.jpg HTTP/1.1" 304 0
+INFO 2025-06-30 13:01:12,613 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 13:01:30,679 basehttp "POST /login/ HTTP/1.1" 200 6806
+INFO 2025-06-30 13:03:11,223 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 13:03:12,381 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 13:03:34,055 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 13:03:34,566 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 13:04:01,334 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 13:04:01,812 autoreload Watching for file changes with StatReloader
+ERROR 2025-06-30 13:04:15,288 basehttp "POST /login/ HTTP/1.1" 500 73470
+INFO 2025-06-30 13:05:00,112 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 13:05:01,121 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 13:05:05,246 basehttp "GET / HTTP/1.1" 200 1706
+WARNING 2025-06-30 13:05:05,496 log Not Found: /favicon.ico
+WARNING 2025-06-30 13:05:05,497 basehttp "GET /favicon.ico HTTP/1.1" 404 4412
+INFO 2025-06-30 13:05:07,803 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 13:05:09,575 basehttp "GET /login/ HTTP/1.1" 200 1275
+ERROR 2025-06-30 13:05:16,186 basehttp "POST /login/ HTTP/1.1" 500 73470
+INFO 2025-06-30 13:05:29,042 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 13:05:29,549 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 13:05:30,672 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 13:05:31,164 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 13:06:10,127 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 13:06:10,659 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 13:06:12,925 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 13:06:13,730 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 13:06:18,653 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 13:06:25,479 basehttp "POST /login/ HTTP/1.1" 200 6816
+INFO 2025-06-30 13:06:31,276 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 13:06:35,716 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 13:06:36,415 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:06:37,558 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 13:06:38,266 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 13:06:40,800 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 13:06:43,141 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:06:44,158 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 13:06:47,980 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 13:06:50,136 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 13:11:45,510 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:12:54,020 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:12:54,701 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 13:13:06,283 basehttp "GET /dashboard/ HTTP/1.1" 200 6816
+INFO 2025-06-30 13:13:14,417 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 13:13:14,970 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:13:28,756 basehttp "GET /dashboard/ HTTP/1.1" 200 6816
+INFO 2025-06-30 13:13:35,795 basehttp "GET /logout/ HTTP/1.1" 302 0
+INFO 2025-06-30 13:13:35,799 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 13:13:40,412 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 13:13:45,763 basehttp "GET /dashboard/ HTTP/1.1" 302 0
+INFO 2025-06-30 13:13:45,774 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 13:15:17,804 basehttp "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-06-30 13:15:18,075 basehttp "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4173
+INFO 2025-06-30 13:15:30,423 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4341
+INFO 2025-06-30 13:15:36,629 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4341
+INFO 2025-06-30 13:15:51,669 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4341
+INFO 2025-06-30 13:16:16,099 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4339
+INFO 2025-06-30 13:16:37,023 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4341
+INFO 2025-06-30 13:16:45,288 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4342
+INFO 2025-06-30 13:16:58,056 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-06-30 13:16:58,160 basehttp "GET /admin/ HTTP/1.1" 200 8213
+INFO 2025-06-30 13:17:17,029 basehttp "GET /admin/accounts/registereduser/ HTTP/1.1" 200 11806
+INFO 2025-06-30 13:17:17,144 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-06-30 13:17:25,226 basehttp "GET /admin/accounts/registereduser/12/change/ HTTP/1.1" 200 12954
+INFO 2025-06-30 13:17:25,313 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-06-30 13:17:30,052 basehttp "GET /admin/accounts/registereduser/ HTTP/1.1" 200 11806
+INFO 2025-06-30 13:17:31,273 basehttp "GET /admin/accounts/registereduser/8/change/ HTTP/1.1" 200 12657
+INFO 2025-06-30 13:17:31,351 basehttp "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-06-30 13:17:32,869 basehttp "GET /admin/accounts/registereduser/ HTTP/1.1" 200 11806
+INFO 2025-06-30 13:17:37,296 basehttp "GET /admin/ HTTP/1.1" 200 8213
+WARNING 2025-06-30 13:17:39,879 log Forbidden (CSRF token from POST incorrect.): /admin/login/
+WARNING 2025-06-30 13:17:39,879 basehttp "POST /admin/login/?next=/admin/ HTTP/1.1" 403 2503
+INFO 2025-06-30 13:17:45,973 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 13:17:48,470 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 13:17:50,359 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 13:17:57,002 basehttp "POST /login/ HTTP/1.1" 200 5093
+INFO 2025-06-30 13:18:01,388 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 13:18:02,143 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:18:05,726 basehttp "GET /profile/ HTTP/1.1" 200 7381
+INFO 2025-06-30 13:18:05,772 basehttp "GET /media/profiles/1258531_yqquxiI.jpg HTTP/1.1" 304 0
+INFO 2025-06-30 13:18:42,940 basehttp "POST /profile/ HTTP/1.1" 302 0
+INFO 2025-06-30 13:18:42,994 basehttp "GET /profile/ HTTP/1.1" 200 7501
+INFO 2025-06-30 13:18:43,105 basehttp "GET /media/profiles/Screenshot_146.png HTTP/1.1" 200 2198119
+INFO 2025-06-30 13:18:46,805 basehttp "GET /profile/ HTTP/1.1" 200 7380
+INFO 2025-06-30 13:18:46,852 basehttp "GET /media/profiles/Screenshot_146.png HTTP/1.1" 304 0
+INFO 2025-06-30 13:18:52,441 basehttp "GET /logout/ HTTP/1.1" 302 0
+INFO 2025-06-30 13:18:52,445 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 13:18:59,849 basehttp "POST /login/ HTTP/1.1" 200 6816
+INFO 2025-06-30 13:19:15,489 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:19:16,313 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 13:19:17,862 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:19:20,488 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 13:19:20,527 basehttp "GET /media/profiles/1258531_uqs56ve.jpg HTTP/1.1" 304 0
+INFO 2025-06-30 13:19:30,984 basehttp "POST /login/ HTTP/1.1" 200 6816
+INFO 2025-06-30 13:20:57,208 basehttp "POST /login/ HTTP/1.1" 200 6817
+INFO 2025-06-30 13:21:13,497 basehttp "POST /login/ HTTP/1.1" 200 6817
+INFO 2025-06-30 13:23:13,253 basehttp "POST /login/ HTTP/1.1" 200 6831
+INFO 2025-06-30 13:23:52,514 basehttp "POST /login/ HTTP/1.1" 200 6846
+INFO 2025-06-30 13:24:12,080 basehttp "POST /login/ HTTP/1.1" 200 6846
+INFO 2025-06-30 13:24:28,027 basehttp "GET /dashboard/ HTTP/1.1" 200 6846
+INFO 2025-06-30 13:24:31,030 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 13:24:32,051 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:24:33,623 basehttp "GET /dashboard/ HTTP/1.1" 200 6846
+INFO 2025-06-30 13:24:35,820 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:24:37,585 basehttp "GET /dashboard/ HTTP/1.1" 200 6846
+INFO 2025-06-30 13:24:41,568 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:24:42,756 basehttp "GET /dashboard/ HTTP/1.1" 200 6846
+INFO 2025-06-30 13:26:28,280 basehttp "GET /dashboard/ HTTP/1.1" 200 6902
+INFO 2025-06-30 13:26:31,662 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 13:26:50,726 basehttp "GET /dashboard/ HTTP/1.1" 200 6910
+INFO 2025-06-30 13:26:53,513 basehttp "GET /dashboard/ HTTP/1.1" 200 6910
+INFO 2025-06-30 13:26:55,472 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 13:26:57,897 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 13:28:45,613 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 13:28:45,655 basehttp "GET /media/profiles/1258531_uqs56ve.jpg HTTP/1.1" 304 0
+INFO 2025-06-30 13:28:59,410 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 14:23:48,779 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 14:23:51,327 basehttp "GET / HTTP/1.1" 200 1706
+WARNING 2025-06-30 14:23:51,554 log Not Found: /favicon.ico
+WARNING 2025-06-30 14:23:51,555 basehttp "GET /favicon.ico HTTP/1.1" 404 4412
+INFO 2025-06-30 14:23:52,649 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 16:48:06,663 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 16:48:07,852 basehttp "GET / HTTP/1.1" 200 1706
+WARNING 2025-06-30 16:48:08,013 log Not Found: /favicon.ico
+WARNING 2025-06-30 16:48:08,013 basehttp "GET /favicon.ico HTTP/1.1" 404 4412
+INFO 2025-06-30 16:48:09,027 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 16:48:10,304 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 16:48:16,768 basehttp "POST /login/ HTTP/1.1" 200 6910
+INFO 2025-06-30 16:48:20,823 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 16:48:29,915 basehttp "POST /login/ HTTP/1.1" 200 5093
+INFO 2025-06-30 16:53:13,615 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 16:53:18,721 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 16:53:22,908 basehttp "GET /dashboard/ HTTP/1.1" 200 5093
+INFO 2025-06-30 16:53:27,916 basehttp "GET /logout/ HTTP/1.1" 302 0
+INFO 2025-06-30 16:53:27,919 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 16:53:41,148 basehttp "POST /login/ HTTP/1.1" 200 6910
+INFO 2025-06-30 16:54:07,669 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 16:54:10,246 basehttp "GET /students/ HTTP/1.1" 200 3341
+INFO 2025-06-30 16:54:34,505 basehttp "GET /profile/ HTTP/1.1" 200 7389
+INFO 2025-06-30 16:54:34,536 basehttp "GET /media/profiles/1258531_uqs56ve.jpg HTTP/1.1" 304 0
+INFO 2025-06-30 17:15:44,856 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:15:46,823 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:15:47,725 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:23:35,962 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:23:46,339 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:23:47,770 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:23:48,689 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:24:24,268 basehttp "POST /register/ HTTP/1.1" 200 1484
+INFO 2025-06-30 17:24:37,382 basehttp "GET /dashboard/ HTTP/1.1" 200 6910
+INFO 2025-06-30 17:24:43,201 basehttp - Broken pipe from ('127.0.0.1', 52596)
+INFO 2025-06-30 17:24:43,221 basehttp "GET /logout/ HTTP/1.1" 302 0
+INFO 2025-06-30 17:24:43,225 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 17:24:54,199 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:24:56,590 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 17:25:12,329 basehttp "POST /login/ HTTP/1.1" 200 1385
+INFO 2025-06-30 17:25:15,054 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:25:39,544 basehttp "POST /register/ HTTP/1.1" 200 1484
+ERROR 2025-06-30 17:25:55,203 log Internal Server Error: /register/
+Traceback (most recent call last):
+  File "C:\Users\ksubh\.virtualenvs\jango-g9vT7u-r\Lib\site-packages\django\utils\datastructures.py", line 84, in __getitem__
+    list_ = super().__getitem__(key)
+KeyError: 'name'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ksubh\.virtualenvs\jango-g9vT7u-r\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ksubh\.virtualenvs\jango-g9vT7u-r\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py", line 14, in register_view
+    name = request.POST['name']
+           ~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ksubh\.virtualenvs\jango-g9vT7u-r\Lib\site-packages\django\utils\datastructures.py", line 86, in __getitem__
+    raise MultiValueDictKeyError(key)
+django.utils.datastructures.MultiValueDictKeyError: 'name'
+ERROR 2025-06-30 17:25:55,205 basehttp "POST /register/ HTTP/1.1" 500 77291
+INFO 2025-06-30 17:26:44,468 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:26:45,074 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:26:51,307 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:26:51,783 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:26:53,939 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:26:54,466 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:26:58,653 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:26:59,112 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:27:03,285 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:27:03,772 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:27:05,928 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:27:06,392 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:27:34,716 basehttp "POST /register/ HTTP/1.1" 200 1484
+INFO 2025-06-30 17:27:56,534 basehttp "POST /register/ HTTP/1.1" 200 1484
+INFO 2025-06-30 17:28:02,719 basehttp "POST /register/ HTTP/1.1" 200 1484
+INFO 2025-06-30 17:28:17,874 basehttp "POST /register/ HTTP/1.1" 200 1484
+INFO 2025-06-30 17:28:35,770 basehttp "POST /register/ HTTP/1.1" 200 1484
+INFO 2025-06-30 17:34:28,185 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:34:29,484 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:34:29,486 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:34:30,596 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:35:00,967 basehttp "POST /register/ HTTP/1.1" 200 1490
+INFO 2025-06-30 17:35:27,089 basehttp "POST /register/ HTTP/1.1" 200 1490
+INFO 2025-06-30 17:36:47,433 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:36:47,940 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:36:49,401 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:36:49,644 basehttp "GET /static/css/images/bacckk.jpg HTTP/1.1" 200 16712
+WARNING 2025-06-30 17:36:49,651 log Not Found: /favicon.ico
+WARNING 2025-06-30 17:36:49,651 basehttp "GET /favicon.ico HTTP/1.1" 404 4585
+INFO 2025-06-30 17:36:59,744 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:37:00,667 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:37:20,919 basehttp "POST /register/ HTTP/1.1" 200 1490
+INFO 2025-06-30 17:37:45,540 basehttp "POST /register/ HTTP/1.1" 200 1490
+INFO 2025-06-30 17:38:11,457 basehttp "POST /register/ HTTP/1.1" 200 1490
+INFO 2025-06-30 17:38:32,241 basehttp "POST /register/ HTTP/1.1" 200 1490
+INFO 2025-06-30 17:38:57,470 basehttp "POST /register/ HTTP/1.1" 200 1490
+INFO 2025-06-30 17:45:12,351 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:45:13,568 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:45:14,449 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:45:33,480 basehttp "POST /register/ HTTP/1.1" 302 0
+INFO 2025-06-30 17:45:33,483 basehttp "GET /verify-otp/ HTTP/1.1" 302 0
+INFO 2025-06-30 17:45:33,486 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:45:43,373 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:45:43,864 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:45:45,130 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:45:45,650 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:45:51,999 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:45:52,482 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:45:54,639 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:45:55,094 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:45:57,240 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:45:57,764 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:45:59,898 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:46:00,364 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:46:01,509 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\accounts\views.py changed, reloading.
+INFO 2025-06-30 17:46:02,015 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:46:19,423 autoreload C:\Users\ksubh\OneDrive\Desktop\pro1\mypro\mypro\urls.py changed, reloading.
+INFO 2025-06-30 17:46:19,947 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:46:29,068 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:46:30,277 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:46:45,737 basehttp "POST /register/ HTTP/1.1" 302 0
+INFO 2025-06-30 17:46:45,741 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 17:46:55,044 basehttp "POST /login/ HTTP/1.1" 200 6900
+INFO 2025-06-30 17:47:03,366 basehttp "GET /students/ HTTP/1.1" 200 3522
+INFO 2025-06-30 17:47:04,219 basehttp "GET /faculty/ HTTP/1.1" 200 3140
+INFO 2025-06-30 17:47:05,185 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:47:23,182 basehttp "POST /login/ HTTP/1.1" 200 6900
+INFO 2025-06-30 17:47:24,685 basehttp "GET /profile/ HTTP/1.1" 200 7343
+INFO 2025-06-30 17:48:09,361 autoreload Watching for file changes with StatReloader
+INFO 2025-06-30 17:48:10,402 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-06-30 17:48:22,736 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-06-30 17:48:25,500 basehttp "GET /login/ HTTP/1.1" 200 1275
+INFO 2025-06-30 17:48:32,852 basehttp "POST /login/ HTTP/1.1" 200 6900
+WARNING 2025-06-30 17:48:38,179 log Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-06-30 17:48:38,180 basehttp "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4523
+INFO 2025-07-08 11:17:19,398 autoreload Watching for file changes with StatReloader
+INFO 2025-07-08 11:17:22,445 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-07-08 11:17:22,521 basehttp "GET /static/css/images/bacckk.jpg HTTP/1.1" 304 0
+WARNING 2025-07-08 11:17:22,596 log Not Found: /favicon.ico
+WARNING 2025-07-08 11:17:22,597 basehttp "GET /favicon.ico HTTP/1.1" 404 4412
+INFO 2025-07-08 11:17:30,479 basehttp "GET / HTTP/1.1" 200 1706
+WARNING 2025-07-08 11:20:01,807 log Not Found: /favicon.ico
+WARNING 2025-07-08 11:20:01,808 basehttp "GET /favicon.ico HTTP/1.1" 404 4412
+INFO 2025-07-08 11:20:05,939 basehttp "GET / HTTP/1.1" 200 1706
+INFO 2025-07-08 11:20:06,623 basehttp "GET /static/css/images/bacckk.jpg HTTP/1.1" 200 16712
+INFO 2025-07-08 11:20:09,265 basehttp "GET /register/ HTTP/1.1" 200 2075
+INFO 2025-07-08 11:20:09,698 basehttp "GET /static/css/styles.css HTTP/1.1" 200 1206
