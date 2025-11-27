@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Student Analytics — Simple Dashboard</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <style>
+                body { font-family: Inter, Arial, sans-serif; background: #0f1724; color: #e6eef6; }
+                .page-container { padding: 30px 18px 40px; max-width: 1200px; margin: 0 auto; }
+                .card-compact { background: linear-gradient(180deg, #0b1220, #0f1724); border: 1px solid rgba(255,255,255,0.06); }
+                .metric { font-size: 28px; font-weight: 700; color: #fff; }
+                .metric-sub { font-size: 13px; color: #b9c6d8; }
+                .chart-card { background: #fff; color: #111; border-radius: 8px; padding: 14px; box-shadow: 0 8px 30px rgba(2,6,23,0.6); }
+        </style>
+</head>
+<body>
+
+    <!-- navbar moved to top so it is visible at page top -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+    <div class="container">
+      <a class="navbar-brand">DASHBOARD</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="{% url 'dashboard' %}">DASHBOARD</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'login' %}">LOGIN</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'register' %}">REGISTER</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'faculty' %}">FACULTY DATA</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'students' %}">STUDENT DATA</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'profile' %}">PROFILE</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'logout' %}">LOGOUT</a></li>
+        </ul>
+      </div>
+    </div>
+    </nav>
+    <div class="page-container" style="padding-top: 12px;">
+        <h1 class="mb-4" style="text-align:center; color: #e6eef6">Student Data Analytics</h1>
+
+        <!-- top summary cards -->
+        <div class="row g-3 mb-4">
+            <div class="col-md-3">
+                <div class="p-3 card-compact rounded-3 h-100">
+                    <div class="metric">{{ total_students|default:'0' }}</div>
+                    <div class="metric-sub">Total students</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="p-3 card-compact rounded-3 h-100">
+                    <div class="metric">{{ num_departments|default:'0' }}</div>
+                    <div class="metric-sub">Departments</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="p-3 card-compact rounded-3 h-100">
+                    <div class="metric">{{ avg_sem4|default:0|floatformat:2 }}</div>
+                    <div class="metric-sub">Average Sem4 GPA</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="p-3 card-compact rounded-3 h-100">
+                    <div class="metric">{{ avg_predicted_sem4|default:0|floatformat:2 }}</div>
+                    <div class="metric-sub">Average Predicted Sem4 GPA</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- charts grid -->
+        <div class="row gy-4">
+            <div class="col-lg-6">
+                <div class="chart-card">
+                    <h5>Department-wise Student Count</h5>
+                    <canvas id="deptChart" height="180"></canvas>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="chart-card">
+                    <h5>Year-wise Count</h5>
+                    <canvas id="yearChart" height="180"></canvas>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="chart-card">
+                    <h5>Average GPA by Semester</h5>
+                    <canvas id="avgChart" height="180"></canvas>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="chart-card">
+                    <h5>Actual vs Predicted — Sem4 GPA</h5>
+                    <canvas id="compareChart" height="180"></canvas>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+<script>
+    // Data from Django (safely parse; fallback to empty)
+    const deptLabels = JSON.parse('{{ dept_labels|default:"[]"|escapejs }}');
+    const deptValues = JSON.parse('{{ dept_values|default:"[]"|escapejs }}');
+
+    const yearLabels = JSON.parse('{{ year_labels|default:"[]"|escapejs }}');
+    const yearValues = JSON.parse('{{ year_values|default:"[]"|escapejs }}');
+
+    const avgLabels = JSON.parse('{{ avg_labels|default:"[]"|escapejs }}');
+    const avgValues = JSON.parse('{{ avg_values|default:"[]"|escapejs }}');
+
+    const studentIndexes = JSON.parse('{{ student_indexes|default:"[]"|escapejs }}');
+    const actualGPA = JSON.parse('{{ actual_gpa|default:"[]"|escapejs }}');
+    const predictedGPA = JSON.parse('{{ predicted_gpa|default:"[]"|escapejs }}');
+
+
+        // Department Chart
+        if (deptLabels.length) {
+            new Chart(document.getElementById('deptChart'), {
+                type: 'bar',
+                data: { labels: deptLabels, datasets: [{ data: deptValues, label: 'Students', backgroundColor: 'rgba(54,162,235,0.9)' }] },
+                options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+            });
+        }
+
+        // Year Chart
+        if (yearLabels.length) {
+            new Chart(document.getElementById('yearChart'), {
+                type: 'bar',
+                data: { labels: yearLabels, datasets: [{ data: yearValues, label: 'Count', backgroundColor: 'rgba(255,99,132,0.9)' }] },
+                options: { responsive: true, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+            });
+        }
+
+        // Average GPA Chart
+        if (avgLabels.length) {
+            new Chart(document.getElementById('avgChart'), {
+                type: 'line',
+                data: { labels: avgLabels, datasets: [{ data: avgValues, label: 'Average GPA', borderColor: 'rgba(75,192,192,1)', backgroundColor: 'rgba(75,192,192,0.15)', tension: 0.3 }] },
+                options: { responsive: true, scales: { y: { beginAtZero: true, suggestedMax: 10 } } }
+            });
+        }
+
+        // Actual vs Predicted
+        if (studentIndexes.length) {
+            new Chart(document.getElementById('compareChart'), {
+                type: 'line',
+                data: { labels: studentIndexes, datasets: [ { label: 'Actual Sem4', data: actualGPA, borderColor: 'rgba(54,162,235,1)', tension: 0.2 }, { label: 'Predicted Sem4', data: predictedGPA, borderColor: 'rgba(255,159,64,1)', tension: 0.2 } ] },
+                options: { responsive: true, scales: { y: { beginAtZero: true, suggestedMax: 10 } } }
+            });
+        }
+</script>
+
+</body>
+</html>

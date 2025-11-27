@@ -1,0 +1,198 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      padding-top: 0px;
+      background-color: #ffffff;
+    }
+    .card-container {
+      background-color: #1f2937;
+      color: black;
+      padding: 2rem;
+      border-radius: 0.5rem;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+    .sidebar {
+      background-color: #1f2937;
+      color: white;
+      min-height: 100vh;
+    }
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      padding: 10px 15px;
+    }
+    .sidebar a:hover {
+      background-color: #58626e;
+    }
+    .card-title {
+      font-weight: bold;
+    }
+    .navbar-custom {
+      background-color: #1f2937;
+    }
+  </style>
+
+
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg navbar-dark navbar-custom ">
+    <div class="container">
+      <a href="{% url 'dashboard' %}"class="navbar-brand fw-bold">DASHBOARD</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="{% url 'graph' %}">ANALYSIS</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="{% url 'login' %}">LOGIN</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="{% url 'register' %}">REGISTER</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="{% url 'faculty' %}">FACULTY DATA</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="{% url 'students' %}">STUDENT DATA</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="{% url 'profile' %}">PROFILE</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="{% url 'logout' %}">LOGOUT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<div class="container-fluid">
+  <div class="row">
+    <!-- Sidebar -->
+    <div class="col-md-2 sidebar p-3">
+      <div class="text-center mb-3">
+        <div class="text-center ">
+  <h3 class="mt-2 text-uppercase">{{ user.name }}</h3>
+  <small class="fs-6">({{ user.rollnumber }})</small> 
+</div>
+
+      </div>
+      <a href="#">What's New</a>
+      <a href="#">Enroll MAC Address</a>
+      <a href="#">Bell The Cats</a>
+      <a href="#">Rce biometric</a>
+      <a href="#">My Credits</a>
+      <a href="#">Bring your buddies</a>
+      <a href="#">Attendance</a>
+      <a href="#">Time table</a>
+      <a href="#">Courses (G-Learn)</a>
+      <a href="#">Course structure</a>
+      <a href="#">Scholarship</a>
+      <a href="#">Academic track</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="col-md-10 p-4">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4>G-Student</h4>
+        <div>
+          <span>Session ⏻ 00 : 00</span>
+          
+        </div>
+      </div>
+
+      <div class="row mb-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Attendance</h5>
+              <p>Total: 0%</p>
+              <p>Present: 0</p>
+              <p>Absent: 0</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Results</h5>
+              <p>CGPA: --</p>
+              <p>SGPA: --</p>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Tuition payments</h5>
+              <table class="table table-sm">
+                <thead>
+                  <tr><th>#</th><th>Payment date</th><th>Amount</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>29-Mar-2025</td><td>------ ₹</td></tr>
+                  <tr><td>2</td><td>30-Jul-2024</td><td>------ ₹</td></tr>
+                  <tr><td>3</td><td>01-Feb-2024</td><td>------ ₹</td></tr>
+                  <tr><td>4</td><td>17-Jul-2023</td><td>------ ₹</td></tr>
+                </tbody>
+              </table>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Current semester courses</h5>
+              <table class="table table-sm">
+                <tr><td>24CSEN2371</td><td>Advanced Coding</td></tr>
+                <tr><td>CSEN2141</td><td>Data analytics</td></tr>
+                <tr><td>CSEN3221</td><td>Distributed Systems</td></tr>
+                <tr><td>EECE3591</td><td>Renewable Energy Systems</td></tr>
+                <tr><td>EECE3621</td><td>Intro to EV Tech</td></tr>
+              </table>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Today's time table</h5>
+              <table class="table table-sm">
+                <tr><td>12:00 to 12:50</td><td>EECE3591</td></tr>
+              </table>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-12">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">G-communications</h5>
+              <table class="table table-sm">
+                <thead><tr><th>Type</th><th>Category</th><th>Date</th><th>Attachment</th></tr></thead>
+                <tbody>
+                  <tr><td>Announcement</td><td>VSP-DOH</td><td>26 Jun 2025</td><td></td></tr>
+                  <tr><td>Announcement</td><td>VSP-KRC</td><td>24 Jun 2025</td><td><a href="#">Download</a></td></tr>
+                  <tr><td>Announcement</td><td>VSP-DOH</td><td>24 Jun 2025</td><td></td></tr>
+                  <tr><td>Announcement</td><td>VSP-KRC</td><td>20 Jun 2025</td><td><a href="#">Download</a></td></tr>
+                </tbody>
+              </table>
+              <a href="#" class="btn btn-sm btn-outline-primary">More..</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
